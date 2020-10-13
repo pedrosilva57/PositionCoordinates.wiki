@@ -16,7 +16,7 @@ To overcome these problems there are solutions, that, for example, use the RSS v
 Another technique analyzed in this category was Urban Sensing and Activity Recognition.
 
 ## Dead Reckoning
-This technique is based on the assumption that the user’s initial position is known, utilizing GPS or other [9]. Based on this information, it calculates the current location by determining the trajectory in space, using data provided by the phone’s sensors [9] [15] [14]. Figure 1 illustrates this kind of system.
+This technique is based on the assumption that the user’s initial position is known, utilizing GPS or other [9]. Based on this information, it calculates the current location by determining the trajectory in space, using data provided by the phone’s sensors [9] [15] [14]. 
 
 With the accelerometer, it is possible to detect when the user has taken a step [9]. Using the magnetometer, which is the base for the compass, and the gyroscope to correct the error caused by the presence of metallic and electrical equipment in the environment, the direction of the step is calculated. By multiplying the number of steps with the step size, the traveled distance is determined.
 
