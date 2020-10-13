@@ -1,1 +1,0 @@
-It is important to note that this application is merely a prototype, that fully implements the Dead Reckoning technique and partially implements the **Fingerprinting** technique, which requires the app to send fingerprints to a remote server, since this part is not working. Any testing with this technique was done by simulating the path taken, with the collected data.
