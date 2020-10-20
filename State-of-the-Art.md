@@ -4,7 +4,7 @@ In this section are presented the related technologies, which were found during 
 Besides Fingerprinting, other wireless-based techniques were studied, like distance estimation based on RSSI, and triangulation.
 
 ## Fingerprinting
-This technique allows for higher precision than other wireless-based techniques, such as simple distance estimation and triangulation, by creating a database of distance measures in previously known coordinates, whose information serves to validate the distance measures obtained during the localization phase [1][5][2].
+This technique allows for higher precision than other wireless-based techniques, such as simple distance estimation and triangulation, by creating a database of distance measures in previously known coordinates, whose information serves to validate the distance measures obtained during the localization phase [2][15][13].
 
 It involves two stages: the training phase and a query phase. In the training phase, the database or fingerprinting map is built, by collecting the RSS measured for each of the AP detected, in several points of the building, registering these values - fingerprints - and the respective location, which is known. In the query phase, the user inquires about his location, and the current RSS values measured for each AP, which will be compared to the values stored in the database. The selected position, which will be approximated, is the one that most closely matches the measurements made.
 
@@ -16,8 +16,8 @@ To overcome these problems there are solutions, that, for example, use the RSS v
 Another technique analyzed in this category was Urban Sensing and Activity Recognition.
 
 ## Dead Reckoning
-This technique is based on the assumption that the user’s initial position is known, utilizing GPS or other [2]. Based on this information, it calculates the current location by determining the trajectory in space, using data provided by the phone’s sensors [2] [5] [4]. 
+This technique is based on the assumption that the user’s initial position is known, utilizing GPS or other [9]. Based on this information, it calculates the current location by determining the trajectory in space, using data provided by the phone’s sensors [9] [15] [14]. 
 
-With the accelerometer, it is possible to detect when the user has taken a step [2]. Using the magnetometer, which is the base for the compass, and the gyroscope to correct the error caused by the presence of metallic and electrical equipment in the environment, the direction of the step is calculated. By multiplying the number of steps with the step size, the traveled distance is determined.
+With the accelerometer, it is possible to detect when the user has taken a step [9]. Using the magnetometer, which is the base for the compass, and the gyroscope to correct the error caused by the presence of metallic and electrical equipment in the environment, the direction of the step is calculated. By multiplying the number of steps with the step size, the traveled distance is determined.
 
 This technique is simple and does not require any additional infrastructure or devices, since it uses sensors present in almost any smartphone today. However, there are a few problems with this technique, like the starting point having to be known; the quality of the sensors, which are affected by noise that can derail the position estimation, accumulating error over time. Because of this, it is normally used together with other techniques.
