@@ -2,7 +2,7 @@
 
 [2] - H. L. Artur Baniukevic, Christian S. Jensen. Hybrid Indoor Positioning With Wi-Fi and Bluetooth: Architecture and Performance. 2013.
 
-[3] - Google Brain. Save and Load Models. https: //www.tensorflow.org/tutorials/keras/ save_and_load#save_the_entire_model.
+[3] - Google Brain. Save and Load Models. https: //www.tensorflow.org/tutorials/keras/save_and_load#save_the_entire_model.
 
 [4] - Google Brain. Basic classification: Classify images of clothing. https://www.tensorflow.org/tutorials/keras/classification.
 
@@ -18,7 +18,7 @@
 
 [10] - Y. M. How to get direction in android (such as north, west). https://stackoverflow.com/questions/8315913/how-to-get-direction-in-android-such-as-north-west.
 
-[11] - S. Mall. Low-effort place recognition with wifi fingerprints using deep learning (keras). https://github.com/mallsk23/place_recognition_wifi_fingerprints_deep_ learning/blob/master/README.md.
+[11] - S. Mall. Low-effort place recognition with wifi fingerprints using deep learning (keras). https://github.com/mallsk23/place_recognition_wifi_fingerprints_deep_learning/blob/master/README.md.
 
 [12] - S. Mall. Low-effort place recognition with wifi fingerprints using deep learning. https://arxiv.org/pdf/1611.02049v1.pdf.
 
