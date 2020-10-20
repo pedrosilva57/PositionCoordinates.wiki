@@ -21,14 +21,3 @@ This technique is based on the assumption that the user’s initial position is 
 With the accelerometer, it is possible to detect when the user has taken a step [2]. Using the magnetometer, which is the base for the compass, and the gyroscope to correct the error caused by the presence of metallic and electrical equipment in the environment, the direction of the step is calculated. By multiplying the number of steps with the step size, the traveled distance is determined.
 
 This technique is simple and does not require any additional infrastructure or devices, since it uses sensors present in almost any smartphone today. However, there are a few problems with this technique, like the starting point having to be known; the quality of the sensors, which are affected by noise that can derail the position estimation, accumulating error over time. Because of this, it is normally used together with other techniques.
-
-# References
-[1] H. L. Artur Baniukevic, Christian S. Jensen. Hybrid Indoor Positioning With Wi-Fi and Bluetooth: Architecture and Performance. 2013.
-
-[2] A. E. M. F. M. Y. R. R. C. He Wang, Souvik Sen. No need to war-drive: Unsupervised indoor location. 2012.
-
-[3] T.-N. D. Y. J. X. L. U.-X. T. Ran Liu, Chau Yuen. Indoor Positioning using Similarity-based Sequence and Dead Reckoning without Training. 2017.
-
-[4] Y. H. Wonho Kang. SmartPDR: Smartphone-Based Pedestrian Dead Reckoning for Indoor Localization. 2015.
-
-[5] H. J. Q. Z. Y. C. S. L. X. Zhenghua Chen, Han Zou. Fusion of WiFi, Smartphone Sensors and Landmarks Using the Kalman Filter for Indoor Location. 2015.
